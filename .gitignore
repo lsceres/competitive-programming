@@ -1,2 +1,5 @@
 solution
 .pch/
+__pycache__/
+*.pyc
+
