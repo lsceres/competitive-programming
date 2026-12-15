@@ -8,7 +8,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from url_parser import REPO_ROOT, SUPPORTED_URLS_HELP, display_path, resolve_target
+from scripts.url_parser import REPO_ROOT, SUPPORTED_URLS_HELP, display_path, resolve_target
 
 TEMPLATE = REPO_ROOT / "template.cpp"
 
