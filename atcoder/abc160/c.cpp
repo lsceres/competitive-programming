@@ -24,4 +24,20 @@ template <class... A> void dbg(const char* s, const A&... a) { cerr << '[' << s 
 
 int main()
 {
+    ll k, n;
+    read(k, n);
+
+    vector<ll> a(n);
+    for (auto& x : a) {
+        read(x);
+    }
+
+    ll gap = -1;
+    for (ll i = 1; i < n; i++) {
+        dbg(a[i] - a[i - 1]);
+        gap = max(gap, abs(a[i] - a[i - 1]));
+    }
+    gap = max(gap, abs((k - a[a.size() - 1]) + a[0]));
+
+    println(k - gap);
 }
